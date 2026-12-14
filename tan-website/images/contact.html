@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heinrich Tan | Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- The same header and navigation are used on all pages. -->
+    <header>
+        <p class="site-title">Heinrich Tan</p>
+        <p class="site-subtitle">Student Portfolio | Web and Technology</p>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Projects</a>
+            <a href="gallery.html">Gallery</a>
+            <a class="current" href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <h1>Contact Me</h1>
+        <p>If you want to ask about my practice projects or share a suggestion, you can use the form below.</p>
+
+        <!-- This is a front-end form example; it needs a backend to send messages. -->
+        <form action="#" method="post">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="name@example.com" required>
+
+            <label for="reason">Reason for contacting</label>
+            <select id="reason" name="reason">
+                <option value="question">General question</option>
+                <option value="project">Project inquiry</option>
+                <option value="suggestion">Suggestion</option>
+            </select>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Write your message..." required></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <section class="content-box">
+            <h2>Contact details</h2>
+            <p><strong>Location:</strong> Bohol, Philippines</p>
+            <p><strong>Email:</strong> tan.heinrich@hnu.edu.ph</p>
+            <p><strong>Phone:</strong> 09714932851</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Heinrich Tan | Personal Portfolio</p>
+        <p>Created with HTML and CSS</p>
+    </footer>
+</body>
+</html>
